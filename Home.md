@@ -1,4 +1,4 @@
-* [Course Procedures](./)
+* [Course Procedures](./Course-Procedures)
 
 
 ## Labs
