@@ -5,7 +5,6 @@ Anne Chinn
 Email: achinn@nwlink.com
 
 ## Course Subject Notes
-***
 https://chnn-anne.gitbook.io/html-css
 
 
