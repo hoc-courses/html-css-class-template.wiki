@@ -1,5 +1,6 @@
 * [Course Procedures](./)
 
+
 ## Labs
 
 ## Assignments
